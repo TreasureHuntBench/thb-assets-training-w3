@@ -1,0 +1,15 @@
+{
+  "cache_id": "CACHE-OPEN-METEO-HISTORICAL-WE-1DCE38EE5A7613ED",
+  "citation": "Open-Meteo Historical Weather API, https://open-meteo.com/en/docs/historical-weather-api",
+  "normalization_rule": "coldest_hour_two_digit",
+  "normalized_value": "23",
+  "query": {
+    "city": "Passau, Germany",
+    "date": "2016-01-21",
+    "timezone": "Europe/Berlin"
+  },
+  "raw_response_hash": "sha256:74a998ae5c5c68ed99b1f0405ef325d72e53cba55bb62b714b7d0600b839361e",
+  "retrieved_at": "2026-07-07T23:22:34Z",
+  "source": "Open-Meteo Historical Weather API",
+  "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=48.5665&longitude=13.4312&start_date=2016-01-21&end_date=2016-01-21&hourly=temperature_2m&timezone=Europe%2FBerlin"
+}

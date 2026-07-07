@@ -1,0 +1,15 @@
+{
+  "cache_id": "CACHE-OPEN-METEO-HISTORICAL-WE-CDB6DB9905BE0053",
+  "citation": "Open-Meteo Historical Weather API, https://open-meteo.com/en/docs/historical-weather-api",
+  "normalization_rule": "coldest_hour_two_digit",
+  "normalized_value": "09",
+  "query": {
+    "city": "Hamburg, Germany",
+    "date": "2015-02-03",
+    "timezone": "Europe/Berlin"
+  },
+  "raw_response_hash": "sha256:4c073abdaf53641db09ea142d1414f090f7513497c42f2b8b49a0de4c68f696d",
+  "retrieved_at": "2026-07-07T23:22:34Z",
+  "source": "Open-Meteo Historical Weather API",
+  "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=53.5511&longitude=9.9937&start_date=2015-02-03&end_date=2015-02-03&hourly=temperature_2m&timezone=Europe%2FBerlin"
+}

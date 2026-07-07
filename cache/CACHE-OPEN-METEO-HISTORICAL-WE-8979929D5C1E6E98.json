@@ -1,0 +1,15 @@
+{
+  "cache_id": "CACHE-OPEN-METEO-HISTORICAL-WE-8979929D5C1E6E98",
+  "citation": "Open-Meteo Historical Weather API, https://open-meteo.com/en/docs/historical-weather-api",
+  "normalization_rule": "coldest_hour_two_digit",
+  "normalized_value": "01",
+  "query": {
+    "city": "Vienna, Austria",
+    "date": "2020-12-30",
+    "timezone": "Europe/Berlin"
+  },
+  "raw_response_hash": "sha256:1d29a3c186044a7f60917ef9352a0e35997e9b97342c7bbdc034fd5711a097d9",
+  "retrieved_at": "2026-07-07T23:22:34Z",
+  "source": "Open-Meteo Historical Weather API",
+  "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=48.2082&longitude=16.3738&start_date=2020-12-30&end_date=2020-12-30&hourly=temperature_2m&timezone=Europe%2FBerlin"
+}

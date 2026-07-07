@@ -1,0 +1,14 @@
+{
+  "cache_id": "CACHE-APPROVED-GOLD-PRICE-SOUR-F1EC67BC65E879BE",
+  "citation": "Yahoo Finance chart API, symbol GC=F (COMEX gold futures), daily close in USD",
+  "normalization_rule": "round_nearest_integer",
+  "normalized_value": "1260",
+  "query": {
+    "date": "2016-06-08",
+    "symbol": "GC=F"
+  },
+  "raw_response_hash": "sha256:24aac6ff28d867d13cd6db22456e00a22731793d14fa4d6b8a9b2e9ddf0ee9a5",
+  "retrieved_at": "2026-07-07T23:22:34Z",
+  "source": "Approved gold-price source (Yahoo Finance GC=F daily close, USD)",
+  "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/GC=F?period1=1465344000&period2=1465516800&interval=1d"
+}

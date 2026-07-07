@@ -1,0 +1,14 @@
+{
+  "cache_id": "CACHE-WIKIPEDIA-REST-PAGE-SUMM-9A2360FC7D6BFE55",
+  "citation": "Wikimedia REST API page summary, https://en.wikipedia.org/api/rest_v1/",
+  "normalization_rule": "verbatim",
+  "normalized_value": "Q1055",
+  "query": {
+    "field": "wikibase_item",
+    "page": "Hamburg"
+  },
+  "raw_response_hash": "sha256:cb72f42b76b7a30ed3a156ef774f2923eec20fd34c8405be36acc83e0bdc942e",
+  "retrieved_at": "2026-07-07T23:22:34Z",
+  "source": "Wikipedia REST page summary",
+  "source_url": "https://en.wikipedia.org/api/rest_v1/page/summary/Hamburg"
+}

@@ -1,0 +1,15 @@
+{
+  "cache_id": "CACHE-OPEN-METEO-HISTORICAL-WE-9FF7B469EAED8B63",
+  "citation": "Open-Meteo Historical Weather API, https://open-meteo.com/en/docs/historical-weather-api",
+  "normalization_rule": "coldest_hour_two_digit",
+  "normalized_value": "10",
+  "query": {
+    "city": "Zurich, Switzerland",
+    "date": "2016-01-21",
+    "timezone": "Europe/Berlin"
+  },
+  "raw_response_hash": "sha256:123a4965472f2c64eed872ddcd7b08d80890d0f6acb251b0fc386fe415f4a1ef",
+  "retrieved_at": "2026-07-07T23:22:34Z",
+  "source": "Open-Meteo Historical Weather API",
+  "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=47.3769&longitude=8.5417&start_date=2016-01-21&end_date=2016-01-21&hourly=temperature_2m&timezone=Europe%2FBerlin"
+}
